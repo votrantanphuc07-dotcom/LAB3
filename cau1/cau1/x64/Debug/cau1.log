@@ -1,0 +1,10 @@
+﻿  cTamGiac.cpp
+D:\OOP\lab3\cau1\cau1\cTamGiac.cpp(6,19): warning C4305: 'initializing': truncation from 'double' to 'float'
+D:\OOP\lab3\cau1\cau1\cTamGiac.cpp(33,15): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\OOP\lab3\cau1\cau1\cTamGiac.cpp(48,16): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+D:\OOP\lab3\cau1\cau1\cTamGiac.cpp(135,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\OOP\lab3\cau1\cau1\cTamGiac.cpp(136,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+D:\OOP\lab3\cau1\cau1\cTamGiac.cpp(137,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  main.cpp
+  Generating Code...
+  cau1.vcxproj -> D:\OOP\lab3\cau1\x64\Debug\cau1.exe

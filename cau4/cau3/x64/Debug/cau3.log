@@ -1,0 +1,3 @@
+﻿  cArray.cpp
+D:\OOP\lab3\cau3\cau3\cau3\cArray.cpp(26,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  cau3.vcxproj -> D:\OOP\lab3\cau3\cau3\x64\Debug\cau3.exe
